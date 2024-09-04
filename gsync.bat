@@ -1,0 +1,9 @@
+@echo off
+echo.
+git checkout development
+
+git pull
+
+git checkout %*
+
+git merge development
