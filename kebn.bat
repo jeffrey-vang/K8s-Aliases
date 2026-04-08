@@ -1,3 +1,3 @@
 @echo off
 echo.
-kubectl config use-context EBDC-Nonprod %*
+kubectl config use-context kub2-eb-np %*

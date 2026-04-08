@@ -1,3 +1,3 @@
 @echo off
 echo.
-kubectl %*
+kubectl -n %k8snamespace% %*

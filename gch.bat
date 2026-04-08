@@ -1,3 +1,3 @@
 @echo off
 echo.
-git checkout -B %*
+git checkout %*
