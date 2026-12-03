@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+. "$(dirname "$(readlink -f "$0")")/_k8sns.sh"
+echo
+kubectl logs -n "$k8snamespace" "$@"

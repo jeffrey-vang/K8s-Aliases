@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+. "$(dirname "$(readlink -f "$0")")/_k8sns.sh"
+echo
+kubectl describe pod -n "$k8snamespace" "$@"

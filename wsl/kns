@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+echo
+echo "$*" > "$HOME/.k8snamespace"
+echo "Namespace set to: $*"
