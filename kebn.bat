@@ -1,3 +1,3 @@
 @echo off
 echo.
-kubectl config use-context kub2-eb-np %*
+kubectl config use-context kub1-eb-np-fqdn %*
